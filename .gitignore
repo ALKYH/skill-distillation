@@ -1,0 +1,48 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated distillation outputs
+data/output/
+runs/
+outputs/
+
+# Skill sample test/evaluation artifacts
+data/
+# data/input/skills/**/evals/
+# data/input/skills/**/scripts/output*.json
+# data/input/skills/**/scripts/example_*
+# data/input/skills/**/references/examples.*
+
+# Local examples and scratch artifacts
+examples/
+scripts/tempCodeRunnerFile.ps1
+tempCodeRunnerFile.*
+*.tmp
+*.temp
+*.log
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
